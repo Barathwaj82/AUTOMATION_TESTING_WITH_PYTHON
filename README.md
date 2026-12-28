@@ -38,6 +38,6 @@ This repository contains Python-based automation testing projects covering API t
 
 ## Author
 
-Bharat
+Barath waj P
 
 Python Automation Testing | Selenium | API Testing | Pytest
