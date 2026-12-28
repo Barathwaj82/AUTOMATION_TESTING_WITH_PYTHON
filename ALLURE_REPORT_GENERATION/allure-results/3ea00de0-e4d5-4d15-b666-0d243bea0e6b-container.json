@@ -1,0 +1,1 @@
+{"uuid": "f7bfcdff-7936-48ba-b28b-60eb25749fdd", "befores": [{"name": "postalcode", "status": "passed", "start": 1798431027491, "stop": 1798431027491}], "afters": [{"name": "postalcode::<lambda>", "start": 1798431045702}], "start": 1798431027491, "stop": 1798431045702}
